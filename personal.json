@@ -1,0 +1,70 @@
+{
+  "personal": {
+    "myImgURL": "./assets/face_abhi.jpeg",
+    "description": "Mathametics student with a passion for digital marketing. I combine information organization skills with SEO and PPC strategy to help content get found. I also build web projects with JavaScript and am currently expanding into Python Automation.",
+    "age": "20",
+    "slills": [
+      "SEO (On-page & Technical)",
+      "Keyword Research",
+      "Google Ads (PPC)",
+      "Google Analytics 4",
+      "Metadata & Cataloguing",
+      "Content Strategy",
+      "JavaScript",
+      "HTML & CSS"
+      
+    ],
+    "about_page_picture":"./assets/face_abhi.jpeg",
+    "socials": [
+      {"anc_icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp5Tzn4ookR8nWB1FnR1MydV3yjiA8xeNOpvcrbQJq1MxUzpBpdeDc9J0&s=10", "anchor_profile":"https://www.linkedin.com/in/abhijit-dutta-00a694421/"},
+    {"anc_icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL1nc7t0ke5mXmIiC7PgsIypNSDwFCqD_I-9p0lba4WQ&s=10", "anchor_profile":"https://x.com/Abhidutta401"},
+    {"anc_icon":"https://static.vecteezy.com/system/resources/previews/022/613/021/non_2x/google-mail-gmail-icon-logo-symbol-free-png.png", "anchor_profile":"mailto:abhijitduttadigitalmarketer@gmail.com"}
+  ]
+  },
+  "acheavements": [
+    "Ranked first in the department for Library Automation coursework",
+    "Grew a personal blog to 5,000 organic monthly visits through SEO",
+    "Completed a mock Google Ads campaign with a 6.2% click-through rate",
+    "Built and deployed 3 web projects using JavaScript"
+  ],
+  "certs": [
+    {
+      "anchorURL": "https://skillshop.withgoogle.com/",
+      "imageURL": "https://picsum.photos/id/180/600/400",
+      "certName": "Google Ads Search Certification",
+      "certDate": "2026-08-14"
+    },
+    {
+      "anchorURL": "https://academy.hubspot.com/courses/seo",
+      "imageURL": "https://picsum.photos/id/119/600/400",
+      "certName": "HubSpot SEO Certification",
+      "certDate": "2026-09-22"
+    },
+    {
+      "anchorURL": "https://www.semrush.com/academy/",
+      "imageURL": "https://picsum.photos/id/366/600/400",
+      "certName": "Semrush Technical SEO Course",
+      "certDate": "2026-10-30"
+    }
+  ],
+  "projects": [
+    {
+      "anchorURL": "https://github.com/",
+      "imageURL": "https://picsum.photos/id/0/600/400",
+      "project_title": "SEO Audit Dashboard",
+      "project_Description": "A JavaScript dashboard that checks a page's title, meta description, heading structure and image alt text, then scores it with fix suggestions."
+    },
+    {
+      "anchorURL": "https://github.com/",
+      "imageURL": "https://picsum.photos/id/24/600/400",
+      "project_title": "Library Catalogue Search App",
+      "project_Description": "A searchable digital catalogue with subject tagging and filters by author, year and category, inspired by classification systems like DDC."
+    },
+    {
+      "anchorURL": "https://github.com/",
+      "imageURL": "https://picsum.photos/id/60/600/400",
+      "project_title": "PPC Campaign Simulator",
+      "project_Description": "A Python script that models ad spend, CPC and conversion rates to compare budget scenarios before launching a campaign."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "isTrending": false,
+    "date": "Dec 3rd, 2026",
+    "title": "The future of SEO, Organic visibility with The Rise in Ai search platforms",
+    "anchor": "articles/ai-search-seo.html",
+    "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeg5LbxQv3ofd1ePuOjOEitlbZssd73iCl3lJpluW2kxAPW4Kq5MILG0NI&s=10",
+    "imageDes": "ai-sure of SEO, Organic visibility with The Rise in Ai search platformsearch-visibility",
+    "code": "0009"
+  },
+  {
+    "isTrending": false,
+    "date": "Dec 2nd, 2026",
+    "title": "Google Ads Smart Bidding: When to Trust the Algorithm and When to Step In",
+    "anchor": "articles/smart-bidding.html",
+    "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAGUMEYuD9nstPF1tG4WCUCY-bkqHVUTjc0CU3rp4YdQ&s=10",
+    "imageDes": "google-ads-smart-bidding",
+    "code": "0008"
+  },
+  {
+    "isTrending": false,
+    "date": "Dec 1st, 2026",
+    "title": "Keyword Research in 2026: Moving From Search Volume to Search Intent",
+    "anchor": "articles/keyword-intent.html",
+    "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHHnvvls5q4fMQZkAANKUlxgOYomcHAHZ5ugBU25GmCw&s=10",
+    "imageDes": "keyword-research-search-intent",
+    "code": "0007"
+  },
+  {
+    "isTrending": true,
+    "date": "Nov 29th, 2026",
+    "title": "Technical SEO Checklist: Core Web Vitals, Crawl Budget and Site Architecture",
+    "anchor": "articles/technical-seo.html",
+    "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-R5NZmQSDNdeNdRXt-rV8dM4fULZntfACJNm7NF6-7Q&s=10",
+    "imageDes": "technical-seo-core-web-vitals",
+    "code": "0006"
+  },
+  {
+    "isTrending": false,
+    "date": "Nov 27th, 2026",
+    "title": "Link Building That Still Works: Digital PR and Original Research",
+    "anchor": "articles/digital-pr-links.html",
+    "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8PuWB5L55wV8-147AqJAe4a7ir8AkVPLuYk-rztM6YCBOSYC0Bv0t4UVi&s=10",
+    "imageDes": "digital-pr-link-building",
+    "code": "0005"
+  },
+  {
+    "isTrending": false,
+    "date": "Nov 25th, 2026",
+    "title": "Writing High-Converting Ad Copy for Search Campaigns",
+    "anchor": "articles/search-ad-copy.html",
+    "imageURL": "https://searchengineland.com/wp-content/seloads/2025/07/gsc-search-results-2-scaled.png",
+    "imageDes": "search-ad-copywriting",
+    "code": "0004"
+  },
+  {
+    "isTrending": false,
+    "date": "Nov 22nd, 2026",
+    "title": "Local SEO Basics: Optimizing Your Google Business Profile",
+    "anchor": "articles/local-seo.html",
+    "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKfwKBYnW8bHFs24PH1kj-MaKjF4MdbWyIE6MsnlYQJ9wyFRBKoW2xNjI&s=10",
+    "imageDes": "google-business-profile-optimization",
+    "code": "0003"
+  },
+  {
+    "isTrending": false,
+    "date": "Nov 20th, 2026",
+    "title": "How to Audit a Website for SEO in Under an Hour",
+    "anchor": "articles/seo-audit.html",
+    "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIc0UKZTUj_Jg0SRikQ2LSh3J1oZfiZXsMori5s8N6g15TR0U0gZ9PKUY&s=10",
+    "imageDes": "website-seo-audit-checklist",
+    "code": "0002"
+  },
+  {
+    "isTrending": false,
+    "date": "Nov 18th, 2026",
+    "title": "PPC Budgeting 101: Allocating Spend Across Campaigns",
+    "anchor": "articles/ppc-budgeting.html",
+    "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-SUPeogAfMh6mp07bpg-BRbnRrPN6GNUbSpHxWjnyMRd_vxMkJlLDkqkv&s=10",
+    "imageDes": "ppc-campaign-budget-allocation",
+    "code": "0001"
+  }
+]
